@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وصول | وكالة التسويق الرقمي</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- شريط التحميل -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">وصول</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p>جاري إعداد رحلة وصولك...</p>
+        </div>
+    </div>
+
+    <!-- الهيدر -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- الشعار -->
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40">
+                            <path d="M20 5 L35 20 L20 35 L5 20 Z" fill="#FF8C42"/>
+                            <circle cx="20" cy="20" r="8" fill="#2A4B8C"/>
+                            <path d="M15 15 L25 25 M25 15 L15 25" stroke="#FFF" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">وصول</span>
+                        <span class="logo-sub">Wosool</span>
+                    </div>
+                </a>
+
+                <!-- القائمة الرئيسية -->
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="#services" class="nav-link">خدماتنا</a></li>
+                    <li><a href="#portfolio" class="nav-link">أعمالنا</a></li>
+                    <li><a href="#about" class="nav-link">من نحن</a></li>
+                    <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                </ul>
+
+                <!-- أزرار الهيدر -->
+                <div class="nav-actions">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i> ابدأ رحلة الوصول
+                    </a>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+
+                <!-- قائمة الجوال -->
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- القائمة الجانبية للجوال -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <span>وصول</span>
+            </div>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav">
+            <li><a href="#home" class="mobile-nav-link">الرئيسية</a></li>
+            <li><a href="#services" class="mobile-nav-link">خدماتنا</a></li>
+            <li><a href="#portfolio" class="mobile-nav-link">أعمالنا</a></li>
+            <li><a href="#about" class="mobile-nav-link">من نحن</a></li>
+            <li><a href="#contact" class="mobile-nav-link">اتصل بنا</a></li>
+        </ul>
+        <div class="mobile-actions">
+            <a href="#contact" class="btn btn-primary btn-block">
+                <i class="fas fa-rocket"></i> ابدأ رحلة الوصول
+            </a>
+        </div>
+    </div>
+
+    <!-- القسم الرئيسي (Hero) -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>وكالة التسويق الرقمي المتكاملة</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">نحن <span class="highlight">جسر وصولك</span></span>
+                    <span class="title-line">إلى عالمك الرقمي</span>
+                </h1>
+                
+                <p class="hero-description">
+                    نُحوِّل استراتيجيات التسويق إلى طرق سريعة توصل علامتك التجارية مباشرةً 
+                    إلى جمهورك المستهدف. رحلتك نحو النجاح الرقمي تبدأ من هنا.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <i class="fas fa-play-circle"></i> ابدأ الرحلة الآن
+                    </a>
+                    <a href="#portfolio" class="btn btn-outline btn-large">
+                        <i class="fas fa-eye"></i> شاهد أعمالنا
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="150">0</div>
+                        <div class="stat-label">مشروع ناجح</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="98">0</div>
+                        <div class="stat-label">رضا عملاء</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="3">0</div>
+                        <div class="stat-label">سنوات خبرة</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-container">
+                    <!-- الصورة الرئيسية للفريق -->
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="فريق وصول يعمل على استراتيجية رقمية"
+                         class="main-image">
+                    <div class="floating-element element-1">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="floating-element element-2">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="floating-element element-3">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#services" class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">خدماتنا</div>
+                <h2 class="section-title">نصمم لك <span class="highlight">حلول وصول</span> ذكية</h2>
+                <p class="section-description">
+                    نقدم مجموعة متكاملة من خدمات التسويق الرقمي لتحقيق أهدافك
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- خدمة 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <div class="icon-circle">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="icon-badge">الأكثر طلباً</div>
+                    </div>
+                    <h3 class="service-title">التسويق عبر وسائل التواصل</h3>
+                    <p class="service-description">
+                        إدارة متكاملة لحساباتك على منصات التواصل الاجتماعي بخطة محتوى إبداعية تخلق تفاعلاً حقيقياً.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> إدارة الحسابات اليومية</li>
+                        <li><i class="fas fa-check-circle"></i> محتوى مرئي وجذاب</li>
+                        <li><i class="fas fa-check-circle"></i> حملات إعلانية مستهدفة</li>
+                    </ul>
+                    <div class="service-cta">
+                        <a href="#contact" class="service-link">
+                            اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                        </a>
+                        <span class="service-duration">مدة التنفيذ: 3-6 أشهر</span>
+                    </div>
+                </div>
+                
+                <!-- خدمة 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <div class="icon-circle">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div class="icon-badge">مميز</div>
+                    </div>
+                    <h3 class="service-title">تحسين محركات البحث</h3>
+                    <p class="service-description">
+                        نرفع موقعك في نتائج محركات البحث لزيادة الزيارات المؤهلة والعملاء المحتملين.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> تحسين تقني للموقع</li>
+                        <li><i class="fas fa-check-circle"></i> بناء روابط خلفية</li>
+                        <li><i class="fas fa-check-circle"></i> تحليل الكلمات المفتاحية</li>
+                    </ul>
+                    <div class="service-cta">
+                        <a href="#contact" class="service-link">
+                            اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                        </a>
+                        <span class="service-duration">مدة التنفيذ: 4-8 أشهر</span>
+                    </div>
+                </div>
+                
+                <!-- خدمة 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <div class="icon-circle">
+                            <i class="fas fa-pen-fancy"></i>
+                        </div>
+                        <div class="icon-badge">جديد</div>
+                    </div>
+                    <h3 class="service-title">إنتاج المحتوى الإستراتيجي</h3>
+                    <p class="service-description">
+                        محتوى قيم يحل مشكلات جمهورك ويبني الثقة بعلامتك التجارية.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> استراتيجية محتوى متكاملة</li>
+                        <li><i class="fas fa-check-circle"></i> كتابة احترافية</li>
+                        <li><i class="fas fa-check-circle"></i> إنتاج مرئيات وأنفوغرافيك</li>
+                    </ul>
+                    <div class="service-cta">
+                        <a href="#contact" class="service-link">
+                            اطلب الخدمة <i class="fas fa-arrow-left"></i>
+                        </a>
+                        <span class="service-duration">مدة التنفيذ: 2-4 أشهر</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="services-cta">
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-map-marked-alt"></i> احصل على خطة مخصصة
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأعمال -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">أعمالنا</div>
+                <h2 class="section-title">إنجازات <span class="highlight">وصول</span> الناجحة</h2>
+                <p class="section-description">
+                    قصص نجاح علامات تجارية وصلت لأهدافها الرقمية
+                </p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- مشروع 1 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="مشروع تسويق سياحي">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>وكالة سياحة وسفر</h3>
+                                <p>زيادة الحجوزات بنسبة 300% عبر الإنستغرام</p>
+                                <a href="#" class="btn btn-outline">شاهد التفاصيل</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">التسويق الاجتماعي</span>
+                        <h3 class="portfolio-title">من 1000 إلى 50,000 متابع</h3>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">+400%</span>
+                                <span class="stat-label">زيادة التفاعل</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">5 أشهر</span>
+                                <span class="stat-label">مدة المشروع</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- مشروع 2 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="مشروع تحسين محركات البحث">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>منصة تعليم إلكتروني</h3>
+                                <p>الوصول للمركز الأول في 50 كلمة مفتاحية</p>
+                                <a href="#" class="btn btn-outline">شاهد التفاصيل</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">تحسين محركات البحث</span>
+                        <h3 class="portfolio-title">من المركز 10 إلى المركز 1</h3>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">+250%</span>
+                                <span class="stat-label">زيادة الزوار</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">6 أشهر</span>
+                                <span class="stat-label">مدة المشروع</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- مشروع 3 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="مشروع محتوى للأزياء">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>علامة أزياء محلية</h3>
+                                <p>بناء استراتيجية محتوى تحول المتابعين لعملاء</p>
+                                <a href="#" class="btn btn-outline">شاهد التفاصيل</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">إنتاج المحتوى</span>
+                        <h3 class="portfolio-title">من 0 إلى 1000 عميل</h3>
+                        <div class="portfolio-stats">
+                            <div class="stat">
+                                <span class="stat-value">70%</span>
+                                <span class="stat-label">معدل التحويل</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">4 أشهر</span>
+                                <span class="stat-label">مدة المشروع</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم من نحن -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">من نحن</div>
+                <h2 class="section-title">فريق <span class="highlight">وصول</span> </h2>
+                <p class="section-description">
+                    فريق من الخبراء المتخصصين يضمنون وصولك الآمن لأهدافك الرقمية
+                </p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- عضو 1 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="أحمد محمد - قائد الفريق">
+                        <div class="member-social">
+                            <a href="https://facebook.com/ahmedmohamed" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://linkedin.com/in/ahmedmohamed" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://instagram.com/ahmedmohamed" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">أحمد محمد</h3>
+                        <span class="member-role">مدير المشاريع</span>
+                        <p class="member-bio">
+                            خبير تسويق رقمي مع 10 سنوات خبرة في قيادة فرق لتحويل الأفكار إلى نتائج.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- عضو 2 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="سارة الخالد - خبيرة وسائل التواصل">
+                        <div class="member-social">
+                            <a href="https://facebook.com/saraalkhaled" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://linkedin.com/in/saraalkhaled" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://instagram.com/saraalkhaled" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">سارة الخالد</h3>
+                        <span class="member-role">خبيرة وسائل التواصل</span>
+                        <p class="member-bio">
+                            متخصصة في التسويق عبر وسائل التواصل الاجتماعي وتحويل المتابعين إلى عملاء.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- عضو 3 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="خالد الفهيد - مصمم جرافيك">
+                        <div class="member-social">
+                            <a href="https://facebook.com/khalidalfahid" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://linkedin.com/in/khalidalfahid" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://instagram.com/khalidalfahid" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">خالد الفهيد</h3>
+                        <span class="member-role">مصمم جرافيك</span>
+                        <p class="member-bio">
+                            مصمم جرافيك محترف يحول الأفكار إلى تصميمات بصرية تجذب الانتباه.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <div class="section-badge">اتصل بنا</div>
+                        <h2 class="section-title">لنبدأ <span class="highlight">رحلة وصولك</span></h2>
+                        <p class="section-description">
+                            املأ النموذج وسنتصل بك خلال 24 ساعة
+                        </p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>اتصل بنا</h4>
+                                <p>+201126302493</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>راسلنا</h4>
+                                <p>hello@wosool.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>زورنا</h4>
+                                <p>شارع التليفزيون، الأقصر، مصر</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- صورة تعبيرية للفريق -->
+                    <div class="team-expression" style="margin-top: 40px; text-align: center;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 15px;">فريقنا في العمل</h4>
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="فريق وصول في الاجتماع"
+                             style="width: 100%; max-width: 400px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                        <p style="color: var(--gray); margin-top: 10px; font-size: 0.9rem;">
+                            فريقنا متحمس دائمًا لمساعدة عملائنا على الوصول لأهدافهم
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">اسمك </label>
+                            <input type="text" id="name" name="name" required placeholder="أحمد محمد">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">بريدك الإلكتروني</label>
+                            <input type="email" id="email" name="email" required placeholder="ahmed@example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">رقم هاتفك</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+966 50 123 4567">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">الخدمة المطلوبة</label>
+                            <select id="service" name="service" required>
+                                <option value="" disabled selected>اختر الخدمة</option>
+                                <option value="social">التسويق الاجتماعي</option>
+                                <option value="seo">تحسين محركات البحث</option>
+                                <option value="content">إنتاج المحتوى</option>
+                                <option value="consultation">استشارة مجانية</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">رسالتك</label>
+                            <textarea id="message" name="message" rows="4" placeholder="كيف يمكننا مساعدتك؟"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> أرسل الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-main">وصول</span>
+                        <span class="logo-sub">Wosool</span>
+                    </div>
+                    <p class="footer-description">
+                        شركاؤك في رحلة الوصول الرقمي
+                    </p>
+                    
+                    <!-- أيقونات التواصل الاجتماعي في الفوتر -->
+                    <div class="footer-social-icons">
+                        <a href="https://facebook.com/wosoolagency" target="_blank" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com/wosoolagency" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/wosool" target="_blank" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://youtube.com/c/wosoolagency" target="_blank" title="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://wa.me/+201126302493" target="_blank" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- صورة شعار الفريق -->
+                    <div class="footer-team-image">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                             alt="شعار فريق وصول">
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>روابط سريعة</h4>
+                        <ul>
+                            <li><a href="#home">الرئيسية</a></li>
+                            <li><a href="#services">خدماتنا</a></li>
+                            <li><a href="#portfolio">أعمالنا</a></li>
+                            <li><a href="#about">من نحن</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>خدماتنا</h4>
+                        <ul>
+                            <li><a href="#services">التسويق الاجتماعي</a></li>
+                            <li><a href="#services">تحسين محركات البحث</a></li>
+                            <li><a href="#services">إنتاج المحتوى</a></li>
+                            <li><a href="#services">التسويق بالبريد</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>تواصل معنا</h4>
+                        <ul>
+                            <li><a href="tel:+201126302493">+201126302493</a></li>
+                            <li><a href="mailto:hello@wosool.com">hello@wosool.com</a></li>
+                            <li><a href="#contact">نموذج الاتصال</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; <span id="currentYear">2024</span> <span>وصول</span>. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- الأزرار الثابتة -->
+    <div class="fixed-buttons">
+        <!-- أيقونة واتساب العائمة -->
+        <a href="https://wa.me/+201126302493" target="_blank" class="whatsapp-float" title="تواصل عبر واتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button class="scroll-top" id="scrollTop">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
